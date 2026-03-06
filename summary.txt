@@ -1,0 +1,2 @@
+Hari ini adalah tugas di topik Git dan GitHub.
+Dan ini adalah file kedua yang saya buat di repository untuk tugas.
